@@ -359,8 +359,8 @@ func (t *Trojan) BuildOutboundDetourConfig(allowInsecure bool) (*conf.OutboundDe
 			t.TlsFingerprint = "chrome"
 		}
 		s.TLSSettings = &conf.TLSConfig{
-			Fingerprint: t.TlsFingerprint,
-			Insecure:    insecure,
+			Fingerprint:   t.TlsFingerprint,
+			AllowInsecure: insecure,
 		}
 
 		if t.SNI != "" {

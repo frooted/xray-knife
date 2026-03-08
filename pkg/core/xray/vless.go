@@ -407,8 +407,8 @@ func (v *Vless) BuildOutboundDetourConfig(allowInsecure bool) (*conf.OutboundDet
 			fp = "chrome"
 		}
 		s.TLSSettings = &conf.TLSConfig{
-			Fingerprint: fp,
-			Insecure:    insecureFlag,
+			Fingerprint:   fp,
+			AllowInsecure: insecureFlag,
 		}
 		if v.SNI != "" {
 			s.TLSSettings.ServerName = v.SNI

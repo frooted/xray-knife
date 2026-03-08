@@ -366,8 +366,8 @@ func (v *Vmess) BuildOutboundDetourConfig(allowInsecure bool) (*conf.OutboundDet
 			v.TlsFingerprint = "chrome"
 		}
 		s.TLSSettings = &conf.TLSConfig{
-			Fingerprint: v.TlsFingerprint,
-			Insecure:    allowInsecure,
+			Fingerprint:   v.TlsFingerprint,
+			AllowInsecure: allowInsecure,
 		}
 		if v.SNI != "" {
 			s.TLSSettings.ServerName = v.SNI
