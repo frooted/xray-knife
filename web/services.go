@@ -14,11 +14,11 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/lilendian0x00/xray-knife/v9/database"
-	pkghttp "github.com/lilendian0x00/xray-knife/v9/pkg/http"
-	"github.com/lilendian0x00/xray-knife/v9/pkg/proxy"
-	"github.com/lilendian0x00/xray-knife/v9/pkg/scanner"
-	"github.com/lilendian0x00/xray-knife/v9/utils"
+	"github.com/frooted/xray-knife/v9/database"
+	pkghttp "github.com/frooted/xray-knife/v9/pkg/http"
+	"github.com/frooted/xray-knife/v9/pkg/proxy"
+	"github.com/frooted/xray-knife/v9/pkg/scanner"
+	"github.com/frooted/xray-knife/v9/utils"
 )
 
 // Lifecycle states for managed services.

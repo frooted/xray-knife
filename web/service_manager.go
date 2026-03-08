@@ -8,9 +8,9 @@ import (
 	"path/filepath"
 	"time"
 
-	pkghttp "github.com/lilendian0x00/xray-knife/v9/pkg/http"
-	"github.com/lilendian0x00/xray-knife/v9/pkg/proxy"
-	"github.com/lilendian0x00/xray-knife/v9/pkg/scanner"
+	pkghttp "github.com/frooted/xray-knife/v9/pkg/http"
+	"github.com/frooted/xray-knife/v9/pkg/proxy"
+	"github.com/frooted/xray-knife/v9/pkg/scanner"
 )
 
 var cfScannerHistoryFile string

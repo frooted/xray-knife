@@ -2,11 +2,11 @@ package net
 
 import (
 	"fmt"
-	"github.com/lilendian0x00/xray-knife/v9/pkg/core/xray"
+	"github.com/frooted/xray-knife/v9/pkg/core/xray"
 	"net"
 	"time"
 
-	"github.com/lilendian0x00/xray-knife/v9/utils/customlog"
+	"github.com/frooted/xray-knife/v9/utils/customlog"
 
 	"github.com/spf13/cobra"
 )

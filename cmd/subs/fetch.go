@@ -9,10 +9,10 @@ import (
 	"time"
 
 	"github.com/alitto/pond/v2"
-	"github.com/lilendian0x00/xray-knife/v9/database"
-	"github.com/lilendian0x00/xray-knife/v9/pkg/core"
-	"github.com/lilendian0x00/xray-knife/v9/utils"
-	"github.com/lilendian0x00/xray-knife/v9/utils/customlog"
+	"github.com/frooted/xray-knife/v9/database"
+	"github.com/frooted/xray-knife/v9/pkg/core"
+	"github.com/frooted/xray-knife/v9/utils"
+	"github.com/frooted/xray-knife/v9/utils/customlog"
 
 	"github.com/spf13/cobra"
 )

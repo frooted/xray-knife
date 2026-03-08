@@ -5,9 +5,9 @@ import (
 	"math/rand"
 	"strings"
 
-	"github.com/lilendian0x00/xray-knife/v9/pkg/core"
-	"github.com/lilendian0x00/xray-knife/v9/pkg/core/protocol"
-	"github.com/lilendian0x00/xray-knife/v9/utils"
+	"github.com/frooted/xray-knife/v9/pkg/core"
+	"github.com/frooted/xray-knife/v9/pkg/core/protocol"
+	"github.com/frooted/xray-knife/v9/utils"
 )
 
 // resolveFixedChain parses a fixed chain from either pipe-separated links
